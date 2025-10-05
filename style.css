@@ -1,0 +1,74 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 90vh;
+    
+}
+.clock{
+    height: 20rem;
+    width:30rem;
+    background: url(https://e7.pngegg.com/pngimages/739/1/png-clipart-rolex-milgauss-clock-watch-rolex-daytona-rolex-angle-white.png);
+    background-size: cover;
+    background-image:-moz-element();
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.clock::before{
+    content: "";
+    height: 10px;
+    width: 10px;
+    background-color: black;
+    position: absolute;
+    z-index: 100;
+    border-radius: 50%;
+}
+.hour,.minute,.second{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+}
+.hour{
+    width: 13rem;
+    height: 10rem;
+    display: flex;
+    justify-content: center;
+}
+.hour::before{
+    content: "";
+    height: 50%;
+    width: 6px;
+    background-color: grey;
+    border-radius: 10px;
+}
+
+.minute{
+    width: 15rem;
+    height: 13rem;
+}
+
+.minute::before{
+    content: "";
+    height: 50%;
+    width: 4px;
+    background-color: grey;
+    border-radius: 10px;
+}
+
+.second{
+    height: 12rem;
+    width: 17rem;
+}
+.second::before{
+    content: "";
+    height: 60%;
+    width: 3px;
+    background-color:red;
+    border-radius: 10px;
+}
+
+
+
